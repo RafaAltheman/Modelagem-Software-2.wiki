@@ -1,5 +1,5 @@
 # Diagrama de Casos de Uso
-<img width="895" height="732" alt="image" src="https://github.com/user-attachments/assets/a4f4f43f-4956-4da4-a84a-b402468025ab" />
+<img width="729" height="696" alt="image" src="https://github.com/user-attachments/assets/1ef19fe9-d2a3-4562-aed8-146112b17b99" />
 
 
 ## UC 01 - Gerenciar usuários controladores
