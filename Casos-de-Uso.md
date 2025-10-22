@@ -7,7 +7,7 @@
 <img width="734" height="781" alt="image" src="https://github.com/user-attachments/assets/a47704ef-8405-4fb2-9589-025751aeb64a" />
 
 ## UC 02 - Mudar de andar
-<img width="552" height="1202" alt="UC 02 - Mudar de andar drawio" src="https://github.com/user-attachments/assets/798ef042-aadc-468c-aa5f-573bbcbfdb7d" />
+<img width="552" height="1072" alt="UC 02 - Mudar de andar drawio (2)" src="https://github.com/user-attachments/assets/d9aef4e4-c791-450a-8e5e-afecf67fbf2c" />
 
 
 ## UC 03 - Gerenciar elevadores
