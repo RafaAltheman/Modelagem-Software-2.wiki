@@ -16,6 +16,6 @@
 
 
 ## UC 05 - Lidar com emergências
-<img width="622" height="1412" alt="UC-05 – Lidar com emergências drawio" src="https://github.com/user-attachments/assets/31d92832-dd91-4d1e-a2a3-67ec440fd335" />
+<img width="644" height="1434" alt="image" src="https://github.com/user-attachments/assets/3c766f7a-4c98-4498-a51f-e0a74ca8acbe" />
 
 
