@@ -3,6 +3,10 @@
 <img width="880" height="599" alt="image" src="https://github.com/user-attachments/assets/de5b59cd-cd21-42d4-8e57-225df328427c" />
 <img width="878" height="611" alt="image" src="https://github.com/user-attachments/assets/932a59a7-d927-4672-9869-ade17b09ba85" />
 
+## UC 02 - Mudar de andar
+<img width="731" height="2443" alt="UC 02 - Mudar de andar drawio (2)" src="https://github.com/user-attachments/assets/20c894db-4490-4d1c-85d9-7c689ca756fb" />
+
+
 ## UC-03 Gerenciar elevadores
 <img width="978" height="475" alt="image" src="https://github.com/user-attachments/assets/05a4cda1-4489-41fa-a398-d2699f3269ac" />
 <img width="1030" height="422" alt="image" src="https://github.com/user-attachments/assets/73254eef-e4e7-4c80-9286-4e7129de116d" />
