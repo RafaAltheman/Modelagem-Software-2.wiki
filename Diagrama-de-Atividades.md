@@ -1,3 +1,5 @@
 UC1
 <img width="1712" height="519" alt="image" src="https://github.com/user-attachments/assets/602c2386-473e-4c14-86c5-988133469665" />
 
+UC2
+<img width="1599" height="349" alt="image" src="https://github.com/user-attachments/assets/e3ca6481-90c0-4c81-a09a-c7520a80dee4" />
