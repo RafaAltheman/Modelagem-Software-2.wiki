@@ -3,3 +3,6 @@ UC1
 
 UC2
 <img width="1599" height="349" alt="image" src="https://github.com/user-attachments/assets/e3ca6481-90c0-4c81-a09a-c7520a80dee4" />
+
+UC3
+<img width="1362" height="491" alt="image" src="https://github.com/user-attachments/assets/e01fddcd-de45-4641-9126-0fe6e3866c56" />
