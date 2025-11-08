@@ -8,6 +8,7 @@
 <img width="1362" height="491" alt="image" src="https://github.com/user-attachments/assets/e01fddcd-de45-4641-9126-0fe6e3866c56" />
 
 ## UC 04 - Realizar check in
+<img width="1410" height="578" alt="image" src="https://github.com/user-attachments/assets/f5522b81-8c88-4d3c-903f-aa7a7950bff8" />
 
 
 ## UC 05 - Lidar com emergências
