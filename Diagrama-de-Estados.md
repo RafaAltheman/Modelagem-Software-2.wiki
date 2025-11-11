@@ -1,5 +1,11 @@
-## Gerenciar usuários controladores
+## UC-01 Gerenciar usuários controladores
 <img width="751" height="512" alt="Gerenciar usuários controladores drawio" src="https://github.com/user-attachments/assets/3bd02b39-9d62-4a59-8d59-eae019e6af0e" />
 
-## Mudar de andar
+## UC-02 Mudar de andar
 <img width="821" height="619" alt="image" src="https://github.com/user-attachments/assets/e2a17c7c-4395-4356-b61e-3cfe5ea3264d" />
+
+## UC-03 Gerenciar elevadores
+
+## UC-04 Realizar check in
+
+## UC-05 Lidar com emergências
