@@ -15,3 +15,6 @@
 ## UC-04 Realizar Check-In
 <img width="655" height="537" alt="image" src="https://github.com/user-attachments/assets/91aca054-c253-4cf5-a9ce-6ad21df72ed4" />
 <img width="635" height="345" alt="image" src="https://github.com/user-attachments/assets/b8d6da17-21a2-465e-9d2a-b3ad548bbee1" />
+
+UC 05 - Lidar com emergências
+
