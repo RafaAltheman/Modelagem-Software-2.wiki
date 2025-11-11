@@ -5,6 +5,7 @@
 <img width="821" height="619" alt="image" src="https://github.com/user-attachments/assets/e2a17c7c-4395-4356-b61e-3cfe5ea3264d" />
 
 ## UC-03 Gerenciar elevadores
+<img width="1530" height="412" alt="image" src="https://github.com/user-attachments/assets/eb312e2b-15e9-4146-8cd2-8b5689b03401" />
 
 ## UC-04 Realizar check in
 
