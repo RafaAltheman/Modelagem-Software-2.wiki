@@ -2,4 +2,4 @@
 <img width="751" height="512" alt="Gerenciar usuários controladores drawio" src="https://github.com/user-attachments/assets/3bd02b39-9d62-4a59-8d59-eae019e6af0e" />
 
 ## Mudar de andar
-<img width="818" height="678" alt="image" src="https://github.com/user-attachments/assets/7d876453-c16b-4549-8d84-fb3b8ceca572" />
+<img width="821" height="619" alt="image" src="https://github.com/user-attachments/assets/e2a17c7c-4395-4356-b61e-3cfe5ea3264d" />
