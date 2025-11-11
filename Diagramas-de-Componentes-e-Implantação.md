@@ -1,3 +1,3 @@
 ## Diagramas de Componentes
 
-## Diagramas Implantação
+## Diagramas de Implantação
