@@ -17,4 +17,9 @@
 <img width="635" height="345" alt="image" src="https://github.com/user-attachments/assets/b8d6da17-21a2-465e-9d2a-b3ad548bbee1" />
 
 ## UC 05 - Lidar com emergências
+<img width="1008" height="816" alt="image" src="https://github.com/user-attachments/assets/c896bdd5-9587-4e60-a4e3-45de04e4312c" />
+<img width="1008" height="655" alt="image" src="https://github.com/user-attachments/assets/097dffae-5d19-4a29-b3a9-52bdb822259c" />
+<img width="1022" height="872" alt="image" src="https://github.com/user-attachments/assets/8003140e-34e2-403a-8b00-2b46694335ad" />
+<img width="1024" height="881" alt="image" src="https://github.com/user-attachments/assets/9d0325ed-d3ef-417b-92fc-a84049117072" />
+
 
